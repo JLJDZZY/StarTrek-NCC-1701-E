@@ -72,7 +72,7 @@ Star Trek - The Next Generation Enterprise-E NCC-1701-E - 1306177.zip
 ### 其他静态托管
 Netlify、Cloudflare Pages、Vercel 等均可直接托管这个静态 HTML。  
 注意：本页约 10 MB，部分拖拽上传服务对 10 MB 单文件较敏感；失败时优先使用 GitHub Pages 或对应平台的 CLI。
----
+
 ## 第三方组件与协议
 | 组件 | 作者 / 来源 | 协议 |
 | --- | --- | --- |
@@ -85,8 +85,9 @@ Netlify、Cloudflare Pages、Vercel 等均可直接托管这个静态 HTML。
 - **CC BY 只适用于模型作者贡献的部分**；它不会授予你对 Star Trek 商标、角色或舰船设计的额外权利。
 - 如果你再分发本页，请保留模型署名、CC BY 链接和本 README 中的协议说明。
 - 页面右下角的可见署名（`METLESITS FLEETYARDS / ND4SPD1919 · CC BY`）请不要删除。
----
+
 ## License
+
 ### Page code — MIT
 Copyright (c) 2026 the project author (see “作者与实现” above)  
 Copyright (c) 2010-2021 Three.js Authors (Three.js r128)
@@ -105,18 +106,18 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
 ### Three.js — MIT
 Three.js r128 is included under the MIT License.  
 Copyright © 2010-2021 Three.js Authors.  
 License: <https://github.com/mrdoob/three.js/blob/r128/LICENSE>
+
 ### 3D model — CC BY
 Sovereign-class Enterprise-E model by **Metlesits Fleet Yards**; OBJ/STL conversion by **nd4spd1919** (Thingiverse thing 1306177).  
 Licensed under **Creative Commons Attribution (CC BY)**.  
 Original listing: <https://www.thingiverse.com/thing:1306177>  
 License reference: <https://creativecommons.org/licenses/by/4.0/>
 Changes made for this project: mesh conversion and re-centering, compact binary/gzip embedding, procedural material replacement, lighting and post-processing, and WebGL scene integration. No original textures were available in the supplied ZIP.
----
+
 ## 免责声明
-Star Trek、U.S.S. Enterprise、NCC-1701-E 及相关名称、标志和舰船设计是 Paramount / CBS 等权利方的商标或版权作品。  
-本项目是**非官方、非商业的粉丝作品**，与权利方不存在隶属、赞助或背书关系。  
-模型作者与本页作者不对因使用本页面产生的任何问题承担责任。
+Star Trek、U.S.S. Enterprise、NCC-1701-E 及相关名称、标志和舰船设计是 Paramount / CBS 等权利方的商标或版权作品。  本项目是**非官方、非商业的粉丝作品**，与权利方不存在隶属、赞助或背书关系。  模型作者与本页作者不对因使用本页面产生的任何问题承担责任。
